@@ -1,16 +1,34 @@
-## Hi there 👋
+# Olá! Eu sou a Lucimar Barbosa 👋
 
-<!--
-**Branca18/Branca18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Educação | Gestão Pedagógica | Inovação | Educação Digital
 
-Here are some ideas to get you started:
+Sou profissional da área da educação, com experiência em coordenação pedagógica, gestão educacional e acompanhamento dos processos de ensino e aprendizagem.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Minha atuação é pautada no compromisso com a qualidade da educação, no desenvolvimento de estratégias pedagógicas, na formação de professores e na busca por resultados educacionais significativos.
+
+## 🎓 Formação e conhecimentos
+
+- Licenciatura em História.
+- Mestrado em Psicologia Educacional.
+- Gestão e Coordenação Pedagógica.
+- Avaliação e acompanhamento da aprendizagem.
+- Planejamento e desenvolvimento de projetos educacionais.
+- Formação e orientação de professores.
+- Educação Inclusiva e práticas pedagógicas.
+
+## 💡 Áreas de interesse
+
+- Educação Corporativa Digital.
+- Tecnologias Educacionais.
+- Metodologias Ativas.
+- Design de Aprendizagem.
+- Desenvolvimento de pessoas.
+- Inovação e transformação digital na educação.
+
+## 🚀 Objetivo profissional
+
+Contribuir para o desenvolvimento de soluções educacionais inovadoras, integrando conhecimentos pedagógicos, tecnologia e estratégias de aprendizagem que promovam o desenvolvimento de pessoas e organizações.
+
+## 🤝 Vamos nos conectar?
+
+Estou aberta a oportunidades, projetos e conexões na área da educação, tecnologia e inovação.  
